@@ -7,6 +7,7 @@ GROOT is an easy-to-use plotting and fitting package that includes a set of GUI 
 - Dataset handling
 
 ## Learning By Example: Code Snippets
-- [[Histograms | Basic Histogram Features]]
-- [[Fitting | Basic Fitting]]
+- [[Omnibus Example | All in One ]]
+- [[Basic Histogram Features | Histograms]]
+- [[Basic Fitting | Fitting ]]
 - [[Advanced Fitting | Advanced Fitting ]]
