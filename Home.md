@@ -14,7 +14,7 @@ All EmbeddedCanvases have powerful GUI tools built right in. Right click on the 
 
 <img src="https://github.com/gavalian/groot/blob/master/images/rightClick.png" width="800">
 ### OptionsPanel
-This is where you can quickly turn a rudimentary plot into a presentation worthy plot within a few clicks. The first page has all of the shortcuts we could think to put in to save you time and the remaining tabs are advanced options for axes and datasets. One of the best uses of this OptionsPanel is to quickly change all pads on a canvas to fine tune you presentation style without rerunning your program.
+This is where you can quickly turn a rudimentary plot into a presentation worthy plot within a few clicks. The first page has all of the shortcuts we could think to put in to save you time, you can even edit all the pads at once! The remaining tabs are advanced options for axes and datasets.
 
 
 ###  FitPanel
