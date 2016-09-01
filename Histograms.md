@@ -13,7 +13,7 @@ public class BasicDemo {
 	public static void main(String[] args) {
 		JFrame frame = new JFrame("Basic GROOT Demo");
 		EmbeddedCanvas canvas = new EmbeddedCanvas();
-		frame.setSize(800,600);
+		frame.setSize(800,500);
 		H1F histogram = new H1F("histogram",100,-5,5); 
 		Random randomGenerator = new Random();
 		for(int i=0; i<5000; i++){
@@ -26,8 +26,10 @@ public class BasicDemo {
 	}
 
 }
-
 ```
+##The Result:
+<img src="https://github.com/gavalian/groot/blob/master/images/basicdemo1.png" width="600">
+
 ##Setting Titles
 But that doesn't look too great. So we should set some titles.
 ```java
@@ -36,20 +38,25 @@ histogram.setTitleY("Counts");
 ```
 But what about the Pad title? That's a part of the EmbeddedPad object.
 ```java
-canvas.getPad(0).setTitle("Title!");
+canvas.getPad(0).setTitle("BasicDemo Test");
 ```
 ##Setting colors and line thickness
 Colors and other attributes are part of the DatasetAttributes object, but are accessible through methods in the different plot types as show below. 
 ```java
 histogram.setLineWidth(2);
 histogram.setLineColor(21);
-histogram.setFillColor(30);
+histogram.setFillColor(34);
 ```
+##The Result:
+<img src="https://github.com/gavalian/groot/blob/master/images/basicdemo1_5.png" width="600">
+
 ##Setting font sizes and font!
 The simplest way to set the font (before we roll out a Style package) is to set the font size and font for the entire canvas (including all the pads) all at once.
 ```java
-canvas.setFont("HanziPen TC");	
-canvas.setFont.setTitleSize(18);
-canvas.setFont.setAxisTitleSize(14);
-canvas.setFont.setAxisLabelSize(12);
+canvas.setFont("HanziPen TC");  
+canvas.setTitleSize(32);
+canvas.setAxisTitleSize(24);
+canvas.setAxisLabelSize(18);
 ```
+##Final Result:
+<img src="https://github.com/gavalian/groot/blob/master/images/basicdemo2.png" width="600">
