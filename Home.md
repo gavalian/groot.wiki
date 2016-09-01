@@ -17,10 +17,10 @@ All EmbeddedCanvases have powerful GUI tools built right in. Right click on the 
 This is where you can quickly turn a rudimentary plot into a presentation worthy plot within a few clicks. The first page has all of the shortcuts we could think to put in to save you time and the remaining tabs are advanced options for axes and datasets. One of the best uses of this OptionsPanel is to quickly change all pads on a canvas to fine tune you presentation style without rerunning your program.
 
 
-<img src="https://github.com/gavalian/groot/blob/master/images/optionsPanel.png" width="400">
 ###  FitPanel
 The Fit Panel allows for quick fitting of datasets using predefined functions. You can choose the method and the options for the fit and soon you'll be able to fit all the pads in a canvas at one time.
 
-
+<img src="https://github.com/gavalian/groot/blob/master/images/optionsPanel.png" width="400">
 <img src="https://github.com/gavalian/groot/blob/master/images/fitPanel.png" width="400">
+
 ###  Dataset handling
