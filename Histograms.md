@@ -1,0 +1,55 @@
+#Introduction to Histogramming
+##Basic histogram
+Here's a basic example showing you how to create and fill a gaussian histogram. This example uses a standard Swing Frame EmbeddedCanvas on the UI side. The EmbeddedCanvas inherits from JPanel, so you are able to put it into JTabbedPanes and do anything that you'd normally do with a JPanel 
+```java
+import java.util.Random;
+import javax.swing.JFrame;
+
+import org.jlab.groot.data.H1F;
+import org.jlab.groot.graphics.EmbeddedCanvas;
+
+public class BasicDemo {
+
+	public static void main(String[] args) {
+		JFrame frame = new JFrame("Basic GROOT Demo");
+		EmbeddedCanvas canvas = new EmbeddedCanvas();
+		frame.setSize(800,600);
+		H1F histogram = new H1F("histogram",100,-5,5); 
+		Random randomGenerator = new Random();
+		for(int i=0; i<5000; i++){
+			histogram.fill(randomGenerator.nextGaussian());
+		}
+		canvas.draw(histogram);
+		frame.add(canvas);
+		frame.setLocationRelativeTo(null);
+		frame.setVisible(true);
+	}
+
+}
+
+```
+##Setting Titles
+But that doesn't look too great. So we should set some titles.
+```java
+histogram.setTitleX("Randomly Generated Function");
+histogram.setTitleY("Counts");
+```
+But what about the Pad title? That's a part of the EmbeddedPad object.
+```java
+canvas.getPad(0).setTitle("Title!");
+```
+##Setting colors and line thickness
+Colors and other attributes are part of the DatasetAttributes object, but are accessible through methods in the different plot types as show below. 
+```java
+histogram.setLineWidth(2);
+histogram.setLineColor(21);
+histogram.setFillColor(30);
+```
+##Setting font sizes and font!
+The simplest way to set the font (before we roll out a Style package) is to set the font size and font for the entire canvas (including all the pads) all at once.
+```java
+canvas.setFont("HanziPen TC");	
+canvas.setFont.setTitleSize(18);
+canvas.setFont.setAxisTitleSize(14);
+canvas.setFont.setAxisLabelSize(12);
+```
