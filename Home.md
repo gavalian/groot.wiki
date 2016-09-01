@@ -20,7 +20,7 @@ This is where you can quickly turn a rudimentary plot into a presentation worthy
 ###  FitPanel
 The Fit Panel allows for quick fitting of datasets using predefined functions. You can choose the method and the options for the fit and soon you'll be able to fit all the pads in a canvas at one time.
 
-<img src="https://github.com/gavalian/groot/blob/master/images/optionsPanel.png" width="400">
-<img src="https://github.com/gavalian/groot/blob/master/images/fitPanel.png" width="400">
+<img src="https://github.com/gavalian/groot/blob/master/images/optionsPanel.png" width="300">
+<img src="https://github.com/gavalian/groot/blob/master/images/fitPanel.png" width="300">
 
 ###  Dataset handling
