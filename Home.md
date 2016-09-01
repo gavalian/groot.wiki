@@ -22,5 +22,3 @@ The Fit Panel allows for quick fitting of datasets using predefined functions. Y
 
 <img src="https://github.com/gavalian/groot/blob/master/images/optionsPanel.png" width="340">
 <img src="https://github.com/gavalian/groot/blob/master/images/fitPanel.png" width="300">
-
-###  Dataset handling
