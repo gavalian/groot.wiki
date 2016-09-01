@@ -30,18 +30,6 @@ barber.setTitleX("E#gamma [GeV]");
 barber.setTitleY("#sigma [nb]");
 canvas.getPad(0).setTitle("Total Cross Section #gammap#rarrowpppbar");
 		
-barber.setMarkerColor(2);
-barber.setLineColor(2);
-barber.setMarkerStyle(0);
-barber.setMarkerSize(7);
-barber.setLineThickness(3);
-		
-bodemkamp.setMarkerColor(4);
-bodemkamp.setLineColor(4);
-bodemkamp.setMarkerStyle(0);
-bodemkamp.setMarkerSize(7);
-bodemkamp.setLineThickness(3);
-		
 canvas.draw(barber);
 canvas.draw(bodemkamp,"same");
 
@@ -56,4 +44,22 @@ frame.setLocationRelativeTo(null);
 frame.setVisible(true);
 ```
 
+##GraphErrors Marker Style
+Here's how to set the marker style, color, line color, and size.
+
+**Marker styles are as follows: 0=Circle,1=Square,2=Triangle,3=Inverted Triangle**
+```java
+barber.setMarkerColor(2);
+barber.setLineColor(2);
+barber.setMarkerStyle(0);
+barber.setMarkerSize(7);
+barber.setLineThickness(3);
+		
+bodemkamp.setMarkerColor(4);
+bodemkamp.setLineColor(4);
+bodemkamp.setMarkerStyle(0);
+bodemkamp.setMarkerSize(7);
+bodemkamp.setLineThickness(3);
+```
+		
 	
