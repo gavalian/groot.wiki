@@ -1,6 +1,6 @@
 GROOT is an easy-to-use plotting and fitting package that includes a set of GUI tools. To make things easy this will be the main source of documentation and the [[Issues | https://github.com/gavalian/groot/issues]] page will be how we we track bugs and feature requests.
 
-## Learning By Example: Code Snippets
+## Learning By Example
 - [[Introduction to Histograms | Histograms]]
 - [[Introduction to GraphErrors | GraphErrors]]
 - [[Two Dimensional Histograms | Histograms2D]]
