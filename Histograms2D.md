@@ -1,4 +1,3 @@
-#Two Dimensional Histograms
 Two dimensional histograms are very similar to one dimensional histograms. Here's a basic demonstration of a 2D histogram.
 ```java
 JFrame frame = new JFrame("Basic GROOT Demo");
