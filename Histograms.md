@@ -1,4 +1,3 @@
-#Introduction to Histogramming with GROOT
 ##Basic histogram
 Here's a basic example showing you how to create and fill a gaussian histogram. This example uses a standard Swing Frame EmbeddedCanvas on the UI side. The EmbeddedCanvas inherits from JPanel, so you are able to put it into JTabbedPanes and do anything that you'd normally do with a JPanel 
 ```java
@@ -27,7 +26,6 @@ public class BasicDemo {
 
 }
 ```
-##The Result:
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo1.png" width="600">
 
 ##Setting Titles
@@ -47,7 +45,6 @@ histogram.setLineWidth(2);
 histogram.setLineColor(21);
 histogram.setFillColor(34);
 ```
-##The Result:
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo1_5.png" width="600">
 
 ##Setting font sizes and font!
@@ -59,7 +56,6 @@ canvas.setAxisTitleSize(24);
 canvas.setAxisLabelSize(18);
 canvas.setStatBoxFontSize(18);
 ```
-##The Result:
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo2.png" width="600">
 
 ##StatBox Options
