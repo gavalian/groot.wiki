@@ -76,7 +76,7 @@ histogram.setOptStat(1110);
 canvas.getPad(0).getAxisY().setLog(true);
 canvas.getPad(0).getAxisZ().setLog(true);
 
-Note: It is highly recommended that you don't rely on autoscale for log scale axes 
+//Note: It is highly recommended that you don't rely on autoscale for log scale axes 
 ```
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo3_log.png" width="600">
 
