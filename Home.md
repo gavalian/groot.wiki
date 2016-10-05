@@ -5,7 +5,7 @@ GROOT is an easy-to-use plotting and fitting package that includes a set of GUI 
 - [[Introduction to GraphErrors | GraphErrors]]
 - [[Two Dimensional Histograms | Histograms2D]]
 - [[Basic Fitting | Fitting ]]
-- [[Advanced Fitting | Advanced Fitting ]]
+- [[Advanced Fitting: Defining a Custom Function | Advanced Fitting ]]
 - [[Advanced Example (Multipad with fitting) | All in One ]]
 - [[Global Style Options | GStyle Options ]]
 
