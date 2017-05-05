@@ -60,5 +60,5 @@ frame.add(c1);
 frame.setLocationRelativeTo(null);
 frame.setVisible(true);
 ```
-#Final Result:
+# Final Result:
 <img src="https://github.com/gavalian/groot/blob/master/images/multipad.png" width="800">
