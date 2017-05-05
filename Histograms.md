@@ -28,7 +28,7 @@ public class BasicDemo {
 ```
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo1.png" width="600">
 
-##Setting Titles
+## Setting Titles
 But that doesn't look too great. So we should set some titles.
 ```java
 histogram.setTitleX("Randomly Generated Function");
@@ -38,7 +38,7 @@ But what about the Pad title? That's a part of the EmbeddedPad object.
 ```java
 canvas.getPad(0).setTitle("BasicDemo Test");
 ```
-##Setting colors and line thickness
+## Setting colors and line thickness
 Colors and other attributes are part of the DatasetAttributes object, but are accessible through methods in the different plot types as show below. 
 ```java
 histogram.setLineWidth(2);
@@ -47,7 +47,7 @@ histogram.setFillColor(34);
 ```
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo1_5.png" width="600">
 
-##Setting font sizes and font!
+## Setting font sizes and font!
 The simplest way to set the font (before we roll out a Style package) is to set the font size and font for the entire canvas (including all the pads) all at once.
 ```java
 canvas.setFont("HanziPen TC");  
@@ -58,7 +58,7 @@ canvas.setStatBoxFontSize(18);
 ```
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo2.png" width="600">
 
-##StatBox Options
+## StatBox Options
 You can now SetOptStat for each individual dataset and the pad will construct a stat box showing the selected items.
 
 ```java
@@ -68,10 +68,10 @@ histogram.setOptStat(1110);
 //Note: if you setOptStat(1110) for the pad, it will only apply to the first dataset
 ```
 
-##Final Result:
+## Final Result:
 <img src="https://github.com/gavalian/groot/blob/master/images/basicdemo3.png" width="600">
 
-##Setting Log Scale
+## Setting Log Scale
 ```java
 canvas.getPad(0).getAxisY().setLog(true);
 canvas.getPad(0).getAxisZ().setLog(true);
