@@ -1,4 +1,4 @@
-##Basic histogram
+## Basic histogram
 Here's a basic example showing you how to create and fill a gaussian histogram. This example uses a standard Swing Frame EmbeddedCanvas on the UI side. The EmbeddedCanvas inherits from JPanel, so you are able to put it into JTabbedPanes and do anything that you'd normally do with a JPanel 
 ```java
 import java.util.Random;
