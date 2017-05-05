@@ -1,9 +1,9 @@
-#GraphErrors
+# GraphErrors
 This example shows how to properly use GraphErrors objects. These 
-##Final Result:
+## Final Result:
 <img src="https://github.com/gavalian/groot/blob/master/images/totalcs_ppbar.png" width="800">
 
-##Example code
+## Example code
 ```java
 double barberx[] = {3.95,4.05,4.15,4.25,4.35,4.45,4.55,4.65,4.75};
 double barbery[] = {.8,3.1,10.0,29.8,31.2,42.5,28.5,39.8,29.7};
@@ -44,7 +44,7 @@ frame.setLocationRelativeTo(null);
 frame.setVisible(true);
 ```
 
-##GraphErrors Marker Style
+## GraphErrors Marker Style
 Here's how to set the marker style, color, line color, and size.
 
 **Marker styles are as follows: 0=Circle,1=Square,2=Triangle,3=Inverted Triangle**
