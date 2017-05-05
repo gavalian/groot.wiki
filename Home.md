@@ -10,7 +10,7 @@ GROOT is an easy-to-use plotting and fitting package that includes a set of GUI 
 - [[Global Style Options | GStyle Options ]]
 
 
-##GUI Feature Showcase
+## GUI Feature Showcase
 All EmbeddedCanvases have powerful GUI tools built right in. Right click on the canvas and you'll be presented with a menu where you can copy, paste, save, and open our GUI tools.
 
 
