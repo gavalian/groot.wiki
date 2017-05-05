@@ -17,9 +17,9 @@ frame.add(canvas);
 frame.setLocationRelativeTo(null);
 frame.setVisible(true);
 ```
-##Final Result:
+## Final Result:
 <img src="https://github.com/gavalian/groot/blob/master/images/histogram2d_demo.png" width="800">
-##Setting log scale axes
+## Setting log scale axes
 ```java
 canvas.getPad(0).getAxisY().setLog(true);
 canvas.getPad(0).getAxisZ().setLog(true);
