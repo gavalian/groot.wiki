@@ -1,4 +1,4 @@
-#Advanced Fitting
+# Advanced Fitting
 This example will show you how to extend Func1D and override the function evaluation method as well as the initial parameter estimation method.
 
 First, Define your custom function by extending Func1D and overriding the evaluate(double x) method. 
