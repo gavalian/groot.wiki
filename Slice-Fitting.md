@@ -52,5 +52,6 @@ fitter.setMax(max);
 //Disables autorange for both
 fitter.setRange(min, max);
 ```
-
+## By GUI
+You can also access all of these features through right clicking on a pad containing an H2F object. This will pop up a window with the fit inspector in it.
 
