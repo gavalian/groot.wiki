@@ -52,6 +52,13 @@ fitter.setMax(max);
 //Disables autorange for both
 fitter.setRange(min, max);
 ```
+Setting the fit mode
+```java
+//Fit Options
+//N = sqrt(N) for point error
+//W = weight all points equally (ignore error)
+//Future: L = Binned log likelihood
+fitter.SetFitOptions("N");
+```
 ## By GUI
 You can also access all of these features through right clicking on a pad containing an H2F object. This will pop up a window with the fit inspector in it.
-
