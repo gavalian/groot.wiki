@@ -14,7 +14,6 @@ GROOT is an easy-to-use plotting and fitting package that includes a set of GUI 
 ## GUI Feature Showcase
 All EmbeddedCanvases have powerful GUI tools built right in. Right click on the canvas and you'll be presented with a menu where you can copy, paste, save, and open our GUI tools.
 
-
 <img src="https://github.com/gavalian/groot/blob/master/images/rightClick.png" width="800">
 
 ### OptionsPanel
@@ -22,5 +21,6 @@ This is where you can quickly turn a rudimentary plot into a presentation worthy
 
 ### FitPanel
 The Fit Panel allows for quick fitting of datasets using predefined functions. You can choose the method and the options for the fit and soon you'll be able to fit all the pads in a canvas at one time.
+
 <img src="https://github.com/gavalian/groot/blob/master/images/optionsPanel.png" width="340">
 <img src="https://github.com/gavalian/groot/blob/master/images/fitPanel.png" width="300">
