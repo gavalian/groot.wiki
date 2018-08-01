@@ -9,6 +9,11 @@ public class CustomFunction extends Func1D{
 
 	public CustomFunction(String name, double min, double max) {
 		super(name, min, max);
+                // user should add parameters to the function so the 
+                // getNPars() function will now how many parameters
+                // the function has
+                addParameter("p0"); // adding a parameter with name "p0"
+                addParameter("p1"); // adding a parameter with name "p1"
 	}
 	
 	//Simple polynomial function of any order
