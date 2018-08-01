@@ -12,5 +12,6 @@ f1.setParameter(2, 1.0);
 ```java
 DataFitter.fit(f1, histogram, "Q"); //No options uses error for sigma
 canvas.draw(f1,"same");
-System.out.println(" par = " + f1.parameter(0).value() + " error = " + f1.parameter(0).error());
+System.out.println(" par = " + f1.parameter(0).value() 
+         + " error = " + f1.parameter(0).error());
 ```
