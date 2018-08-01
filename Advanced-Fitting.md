@@ -14,6 +14,8 @@ public class CustomFunction extends Func1D{
                 // the function has
                 addParameter("p0"); // adding a parameter with name "p0"
                 addParameter("p1"); // adding a parameter with name "p1"
+                addParameter("p2"); // adding a parameter with name "p2"
+                addParameter("p3"); // adding a parameter with name "p3"
 	}
 	
 	//Simple polynomial function of any order
@@ -45,14 +47,10 @@ public class CustomFunctionDemo {
 		EmbeddedCanvas canvas = new EmbeddedCanvas();
 		frame.setSize(800,500);
 		H1F histogram = new H1F("histogram",100,-5.0,5.0); 
-		CustomFunction f1 = new CustomFunction("CustomFunction", -5.1, 5.1);
-		f1.addParameter("p0");
+		CustomFunction f1 = new CustomFunction("CustomFunction", -5.1, 5.1);	
 		f1.setParameter(0, 30.0);
-		f1.addParameter("p1");
 		f1.setParameter(1, -6.0);
-		f1.addParameter("p2");
 		f1.setParameter(2, 1.8);
-		f1.addParameter("p3");
 		f1.setParameter(3, .0001);
 
 		RandomFunc rndm = new RandomFunc(f1);
