@@ -5,6 +5,15 @@ ParallelSliceFitter fitter = new ParallelSliceFitter(histogram);
 fitter.fitSlicesX();
 canvas.draw(fitter.getMeanSlices());
 ```
+In some cases where not all of the slices in 2D histogram have large statistics
+for the fit to be reliable it is convenient to limit the fits only to the bins
+with sufficient statistics. To do this one could use:
+
+```java
+// only fit slices containing 250 or more events
+fitter.setMinEvents(250); 
+fitter.fitSlicesX();
+```
 
 ## Accessing the Fit Results
 Here's a list of methods that return GraphErrors objects:
